@@ -11,10 +11,9 @@ Hecha el 16 dic 2026. Viajan 3 personas desde Bogotá. Alojamiento gratis en CDM
 | México, 10 días (boda 30 jul) | **USD 2.300 – 3.500** |
 | Europa A: España y Portugal, 14 días | **6.700 – 9.900 €** (≈ USD 7.700 – 11.400) |
 | Europa B: España, Múnich y Londres, 14 días | **7.000 – 11.300 €** (≈ USD 8.000 – 13.000) |
-| Orlando, 7 días (Disney Marathon 2028), sin parques | **USD 2.600 – 4.400** |
-| Orlando, parques opcionales (4 días) | + USD 1.350 – 1.800 |
+| Orlando, 7 días (3 maratonistas, con parques) | **USD 4.500 – 6.800** |
 
-Los tres viajes con Europa A suman unos **USD 12.600 – 19.300**. Con Europa B, unos **USD 12.900 – 20.900**.
+Los tres viajes con Europa A suman unos **USD 14.500 – 21.700**. Con Europa B, unos **USD 14.800 – 23.300**.
 
 ## 1. México, 10 días
 
@@ -76,18 +75,18 @@ La B cuesta entre ~300 y 1.400 € más que la A en total, pero no paga hotel la
 | Concepto | USD |
 |---|---|
 | Tiquetes BOG–Orlando directo, 3 personas (Avianca, LATAM, Spirit; 350–700 por persona) | 1.050 – 2.100 |
-| Inscripción de 1 corredor (maratón, estimado; ver nota) | 260 – 300 |
-| Carro 7 días + peajes y parqueadero | 365 – 590 |
+| Inscripción al maratón, 3 corredores (260–300 cada una, estimado; ver nota) | 780 – 900 |
+| Carro económico por Turo, 7 días (40–60 por día con tarifas; estimado) | 280 – 420 |
+| Gasolina, peajes y parqueo de parques (~30 por día de parque) | 120 – 200 |
 | Comida, 7 días (USD 45–65 por persona por día) | 945 – 1.365 |
-| **Total sin parques** | **2.600 – 4.400** |
-| Parques, 4 días, 3 personas (opcional, estimado) | 1.350 – 1.800 |
+| Parques, 4 días, 3 personas (estimado) | 1.350 – 1.800 |
+| **Total** | **4.500 – 6.800** |
 
-**Inscripciones:** una fuente muestra ~USD 225–260 más cuota para media y maratón, y otra muestra USD 900 con compromiso de recaudar fondos para una causa. Confírmalo en runDisney cuando abran. Cada corredor adicional suma lo mismo.
+**Inscripciones:** una fuente muestra ~USD 225–260 más cuota para media y maratón, y otra muestra USD 900 con compromiso de recaudar fondos para una causa. Confírmalo en runDisney cuando abran. Los 3 deben inscribirse el día de apertura, porque el maratón se agota. Reparte los parques lejos de la carrera: evita el sábado antes y deja el día de la meta para descansar.
 
 ## 4. Lo que falta para afinar
 
-1. ¿Cuántas personas corren en Orlando y qué carrera (5K, 10K, media o maratón)?
-2. ¿Se quieren quedar en Orlando 7 días con parques, o solo la semana de la carrera?
-3. ¿Alquilan carro en Orlando, o les prestan uno?
-4. Pasaportes y visas: visa de EE.UU., ETA del Reino Unido, ETIAS de la UE. Revísalos con tiempo.
-5. Alertas de precio en Google Flights para las 4 rutas: BOG–CDMX, BOG–Madrid, Londres–BOG y BOG–Orlando.
+1. Asumí que los 3 corren el maratón de 42 K. Si corre menos gente, bajan 260–300 por persona.
+2. Turo: revisa el seguro y si aceptan licencia colombiana antes de reservar.
+3. Pasaportes y visas: visa de EE.UU., ETA del Reino Unido, ETIAS de la UE. Revísalos con tiempo.
+4. Alertas de precio en Google Flights para las 4 rutas: BOG–CDMX, BOG–Madrid, Londres–BOG y BOG–Orlando.
